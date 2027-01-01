@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>karity — Projects</title>
 <meta name="description" content="karity의 오디오, Lua, 게임, 보안 프로젝트 10개를 만나보세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://karity.pages.dev/">
+<meta property="og:title" content="karity — Projects">
+<meta property="og:description" content="오디오, Lua, 게임, 보안. karity의 프로젝트 10개.">
+<meta property="og:image" content="https://karity.pages.dev/studio.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#09090d">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <script defer src="art.js"></script>
@@ -23,14 +30,13 @@
 <main>
 <section class="hero"><canvas id="wave" aria-hidden="true"></canvas>
 <div class="wrap intro">
-<div class="eyebrow"><i></i> Independent developer</div>
 <h1>karity<span>.</span></h1>
 <p id="tagline">음악을 듣고, 코드를 읽고, 게임을 탐구하며<br>직접 만든 도구들을 모았습니다.</p>
 </div></section>
 <section class="wrap gallery" id="projects">
-<div class="toolbar"><h2>Projects <sup id="count">10</sup></h2>
+<div class="toolbar"><h2>Projects <sup id="count" aria-live="polite">10</sup></h2>
 <div id="filters" role="group" aria-label="프로젝트 분야"></div></div>
-<div id="cards"></div>
+<div id="cards"><div id="featured"></div><div id="index"></div></div>
 <noscript><a href="https://github.com/karity-0?tab=repositories">GitHub에서 프로젝트 보기 ↗</a></noscript>
 </section>
 </main>
