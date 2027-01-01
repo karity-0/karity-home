@@ -1,0 +1,67 @@
+body{--tone:#b69aff;--rgb:166,113,255;background:radial-gradient(ellipse 75% 490px at 80% 0,rgba(var(--rgb),.14),transparent),#09090e;min-height:100vh}
+body[data-page=luare]{--tone:#85c9ff;--rgb:86,156,255}
+.wrap{width:min(1180px,90%)}
+nav a{font-size:14px}
+.lead{padding:45px 0 30px}
+small,.label{font:600 12px/1.4 ui-monospace,Consolas,monospace;color:var(--tone);letter-spacing:.09em}
+h1{font-size:clamp(40px,5vw,68px);margin:10px 0 14px;line-height:1.06;letter-spacing:-.06em}
+h1 span{color:var(--tone)}
+p,#help{font-size:16px;color:#bcbac9;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}
+.panel{border:1px solid #2e2d3b;border-radius:18px;background:#13131b;min-width:0;overflow:hidden;display:flex;flex-direction:column}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.head,.actions,.metrics{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.head{min-height:65px;padding:12px 18px;border-bottom:1px solid var(--line);justify-content:space-between}
+#tool button,select,input:not([type=range],[type=checkbox]){padding:0 14px;min-height:40px;border:1px solid #ffffff16;border-radius:10px;font-weight:600;font-family:inherit;font-size:14px;background:#252530;color:#f4f2ff;max-width:100%}
+#tool button:hover{background:#363643}
+#tool .primary{background:var(--tone);color:#101018;font-weight:bold;padding:0 22px}
+#tool .primary:hover{filter:brightness(1.09);background:var(--tone)}
+#tool button:disabled{opacity:.44;cursor:default}
+input,select,textarea{accent-color:var(--tone)}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--tone);outline-offset:-2px}
+textarea{display:block;border:0;resize:vertical;background:#0e0e15;color:#ebebfb;padding:19px;font:15px/1.7 Consolas,monospace;tab-size:2;width:100%;height:clamp(300px,41vh,580px);min-height:200px;flex:1 0 auto}
+textarea[readonly]{color:#cdbdff}
+.actions{padding:14px 18px;min-height:68px}
+.actions label{display:flex;align-items:center;gap:5px;font-size:14px}
+.actions :last-child:not(input){margin-left:auto}
+.metrics{padding:12px 18px;min-height:52px;color:var(--tone);background:rgba(var(--rgb),.06);font:14px monospace}
+#tree{background:radial-gradient(#ffffff12 .8px,transparent 1px) 0 0/14px 14px,#0e1018;padding:12px 16px;overflow:auto;height:calc(clamp(300px,41vh,580px) + 16px);flex:1 1 auto}
+#tool .node{display:flex;gap:10px;align-items:center;text-align:left;margin:6px 0;color:#cdd8f5;background:#171e2c;width:fit-content;max-width:100%;border-color:#354965;font:14px/1.4 Consolas,monospace;overflow-wrap:anywhere;padding:8px 10px}
+#tool .node:hover{border-color:var(--tone)}
+.node b{color:var(--tone);font-weight:400;flex:none}
+.branch{border-left:1px solid #446092;padding-left:16px;margin-left:12px}
+#tree .branch:nth-child(n+1){min-width:140px}
+#status{min-height:46px;padding:12px 2px;color:var(--tone);font-size:14px}
+#status.error{color:#ff9bad}
+details{border-top:1px solid var(--line);padding:20px 0 36px}
+summary{cursor:pointer;font-weight:600}
+#help{padding-top:12px;font-size:14px;max-width:840px;white-space:pre-line}
+.hint{font-size:14px;color:#aaa9bd}
+.broadcast{grid-template-columns:1.2fr 1fr}
+.stage{position:relative;min-height:340px;padding:24px;background:radial-gradient(ellipse at 50% 60%,#322259,#12121b 82%);justify-content:space-between}
+.stage .head{border:0;padding:0;min-height:0}
+#scope{width:100%;height:140px}
+#clock{font:clamp(36px,4vw,60px) monospace;text-align:center;letter-spacing:.02em}
+#live{color:#c2bfce}
+#live.on{color:#6af1ba}
+.setup{padding:24px;gap:16px;justify-content:center}
+.setup h2{font-size:24px;letter-spacing:-.04em}
+.setup .actions{padding:0;min-height:0}
+.setup .actions button{flex:1}
+#tool .setup button,select{min-height:46px}
+#tool .stop{background:#432131;color:#ffadb4}
+#link{width:100%;cursor:text}
+#player{width:100%}
+#source{width:100%}
+@media(max-width:820px){
+.split{grid-template-columns:minmax(0,1fr);gap:14px}
+.lead{padding:28px 0 21px}
+.head,.actions{padding:12px;min-height:56px}
+textarea{height:245px;font-size:16px;padding:14px}
+#tree{max-height:420px}
+.setup,.stage{padding:18px}.stage{min-height:230px}#scope{height:88px}
+p{font-size:15px}.lead p{font-size:14px}
+#tool button{padding:0 11px;min-height:42px}
+#tool .primary{padding:0 15px}
+.head strong{font-size:15px}
+}
+@media(max-width:380px){.actions{gap:5px}.actions label{font-size:13px}#tool button{font-size:13px}}
