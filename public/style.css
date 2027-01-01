@@ -141,4 +141,3 @@ nav{gap:16px;font-size:14px}nav button:after{padding-right:16px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 [hidden]{display:none!important}
-.launch{display:block;width:fit-content;color:var(--accent);font-weight:600;font-size:14px;margin-top:20px}.feature:hover .launch{text-decoration:underline;text-underline-offset:5px}@media(max-width:680px){.launch{margin-top:11px;font-size:13px}}
