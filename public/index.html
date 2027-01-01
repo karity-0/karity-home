@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>karity — 프로젝트</title>
+<meta name="description" content="karity의 프로젝트 모음. AudioRoom으로 PC 소리를 친구와 함께 들어보세요.">
+<style>
+*{box-sizing:border-box}
+body{margin:auto;background:#0b0a10;color:#faf9ff;font:16px/1.65 system-ui,"Malgun Gothic",sans-serif;max-width:1290px;padding:0 6%;word-break:keep-all}
+header,footer,a,strong{display:flex;align-items:center;gap:12px}
+header,footer{justify-content:space-between;padding:25px 0}
+strong{font-size:25px;letter-spacing:-1px}
+svg{width:30px;color:#ad8aff}
+a{color:inherit;text-decoration:none;font-weight:600;font-size:15px;width:fit-content}
+a:hover{color:#cbb6ff}
+main{margin:6vh 0 9vh}
+h1{font-size:clamp(34px,4vw,56px);letter-spacing:-.065em;line-height:1.2}
+article{border:1px solid #322944;border-radius:28px;background:radial-gradient(ellipse 65% 110% at 78% 58%,#57359b 0%,#291e48 48%,transparent 86%),#14121c;display:grid;grid-template-columns:43% 57%;align-items:center;overflow:hidden}
+section{padding:12% 0 12% 12%;z-index:1}
+small{color:#bba4ff;font:600 12px monospace;letter-spacing:.14em}
+h2{font-size:clamp(39px,4.7vw,64px);letter-spacing:-.06em;line-height:1;margin:18px 0 25px}
+p{font-size:clamp(16px,1.5vw,20px);letter-spacing:-.035em;color:#ded9ec}
+section a{background:#c2a6ff;color:#160d27;padding:13px 22px;border-radius:13px;margin:30px 0 18px}
+section a:hover{background:#d9c8ff;color:black}
+aside,footer{font-size:13px;color:#b6afc6}
+figure{position:relative;margin:0;aspect-ratio:1.28}
+img{position:absolute;box-shadow:0 24px 48px #07031480;border:1px solid #ffffff2b}
+img:first-child{width:80%;left:2%;top:10%;border-radius:3%}
+img:last-child{width:25%;right:6%;bottom:5%;border:4px solid #312c42;border-radius:12% / 6%}
+footer{border-top:1px solid #27242e}
+@media(max-width:800px){
+main{margin:3vh 0 5vh}
+article{display:flex;flex-direction:column;background:radial-gradient(ellipse 90% 56% at 62% 79%,#523196,transparent),#15121f}
+section{padding:8% 8% 0;width:100%}
+figure{width:95%;max-width:460px}
+section a{margin:22px 0 14px}
+}
+</style>
+<header><strong><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M2 4h8v24H2zm10 12L22 4h9L21 16l10 12h-9z"/></svg>karity</strong><a href="https://github.com/karity-0">GitHub ↗</a></header>
+<main>
+<h1>프로젝트</h1>
+<article>
+<section>
+<small>01 / LIVE AUDIO</small>
+<h2>AudioRoom</h2>
+<p>PC에서 듣는 소리를 친구와 함께.<br>Windows에서 방을 열고 링크를 보내면<br>친구는 휴대폰 브라우저로 들어와요.</p>
+<a href="https://github.com/karity-0/AudioRoom#readme">사용 방법 보기 <span aria-hidden="true">↗</span></a>
+<aside>다른 네트워크에서 들으려면 외부 중계 서버가 필요해요.</aside>
+</section>
+<figure><img src="studio.png" alt="AudioRoom 스튜디오의 실시간 송출 화면"><img src="mobileTrack.png" alt="휴대폰에서 보는 현재 곡과 재생 버튼"></figure>
+</article>
+</main>
+<footer>© karity<a href="https://github.com/karity-0?tab=repositories">전체 저장소 ↗</a></footer>
+</html>
